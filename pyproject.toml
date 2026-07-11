@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "edh-rules-coach"
-version = "0.1.0"
+version = "0.1.1"
 description = "A conservative, rules-aware coaching engine for Commander-style tabletop game states."
 readme = "README.md"
 requires-python = ">=3.11"
@@ -22,7 +22,7 @@ classifiers = [
   "Topic :: Games/Entertainment :: Board Games",
   "Topic :: Software Development :: Testing",
 ]
-dependencies = []
+dependencies = ["Pillow>=10.0"]
 
 [project.urls]
 Homepage = "https://github.com/stnmftnkgx-rgb/edh-rules-coach"
