@@ -24,7 +24,7 @@ The project is intentionally conservative. When legality or screen-state confide
 - Optional Forge integration through a JSON bridge; no Forge source or binaries are committed.
 - Heuristic, linear-policy, Forge-prior, and state-policy training/evaluation utilities.
 - Screenshot/TTS annotation helpers with a low-confidence abstention gate.
-- 123 standard-library unit tests.
+- 130 unit tests.
 
 ## Project status
 
@@ -88,6 +88,15 @@ The smallest useful state contains players, zones, turn/phase information, and e
 - enough public information for conservative fallback generation.
 
 Start with [data/sample_state.json](data/sample_state.json). Do not include private player information in bug reports.
+
+Validate a state before sending it to the coach or an external engine:
+
+```powershell
+edh-coach validate-state --state data/sample_state.json
+edh-coach validate-state --state data/sample_state.json --json
+```
+
+The versioned Draft 2020-12 contract is distributed with the package at [src/mtg_ai/schemas/game-state.schema.json](src/mtg_ai/schemas/game-state.schema.json). Engine-specific extension fields are allowed, while the required core shape and known field types are checked.
 
 ## Contributing
 

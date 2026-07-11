@@ -37,6 +37,7 @@ from .state_template import (
     create_personal_state_template,
     parse_card_args,
 )
+from .state_schema import SCHEMA_RESOURCE, validate_game_state_file
 from .table_status import resolve_table_status_values, write_table_status_template
 from .training import run_builtin_smoke
 from .tts_recommendation import (
@@ -78,6 +79,17 @@ def main(argv: list[str] | None = None) -> int:
         action="store_true",
         help="Use the experimental headless Forge probe to produce playable actions.",
     )
+
+    validate_state = sub.add_parser(
+        "validate-state",
+        help="Validate a game-state JSON file against the public schema.",
+    )
+    validate_state.add_argument("--state", required=True)
+    validate_state.add_argument(
+        "--schema",
+        help="Optional custom Draft 2020-12 schema path.",
+    )
+    validate_state.add_argument("--json", action="store_true")
 
     overlay = sub.add_parser("overlay", help="Open a topmost local overlay window.")
     overlay.add_argument("--state", required=True)
@@ -532,6 +544,19 @@ def main(argv: list[str] | None = None) -> int:
     forge_legal.add_argument("--json", action="store_true")
 
     args = parser.parse_args(argv)
+
+    if args.cmd == "validate-state":
+        result = validate_game_state_file(args.state, schema_path=args.schema)
+        if args.json:
+            print(json.dumps(result.to_dict(), ensure_ascii=False, indent=2))
+        elif result.valid:
+            print(f"VALID: {result.state}")
+            print(f"Schema: {result.schema or SCHEMA_RESOURCE}")
+        else:
+            print(f"INVALID: {result.state}")
+            for error in result.errors:
+                print(f"  {error.path}: {error.message} [{error.validator}]")
+        return 0 if result.valid else 1
 
     if args.cmd == "recommend":
         state = load_state(args.state)
