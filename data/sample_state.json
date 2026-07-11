@@ -1,0 +1,192 @@
+{
+  "turn": 5,
+  "active_player": "You",
+  "phase": "precombat_main",
+  "source": "manual_sample",
+  "confidence": 0.92,
+  "notes": [
+    "This is a hand-written sample state used before Forge/XMage integration."
+  ],
+  "players": [
+    {
+      "name": "You",
+      "life": 34,
+      "known_deck": true,
+      "available_mana": 5,
+      "lands_played_this_turn": 0,
+      "commander": {
+        "name": "Aesi, Tyrant of Gyre Strait",
+        "mana_value": 6,
+        "types": ["Creature"],
+        "colors": ["G", "U"],
+        "oracle_text": "You may play an additional land on each of your turns. Whenever a land enters the battlefield under your control, you may draw a card."
+      },
+      "hand": [
+        {
+          "name": "Forest",
+          "mana_value": 0,
+          "types": ["Land"],
+          "colors": [],
+          "oracle_text": ""
+        },
+        {
+          "name": "Cultivate",
+          "mana_value": 3,
+          "types": ["Sorcery"],
+          "colors": ["G"],
+          "oracle_text": "Search your library for up to two basic land cards, reveal those cards, put one onto the battlefield tapped and the other into your hand."
+        },
+        {
+          "name": "Beast Within",
+          "mana_value": 3,
+          "types": ["Instant"],
+          "colors": ["G"],
+          "oracle_text": "Destroy target permanent. Its controller creates a 3/3 green Beast creature token."
+        },
+        {
+          "name": "Rhystic Study",
+          "mana_value": 3,
+          "types": ["Enchantment"],
+          "colors": ["U"],
+          "oracle_text": "Whenever an opponent casts a spell, you may draw a card unless that player pays 1."
+        }
+      ],
+      "battlefield": [
+        {
+          "controller": "You",
+          "tapped": false,
+          "power": 1,
+          "toughness": 1,
+          "card": {
+            "name": "Llanowar Elves",
+            "mana_value": 1,
+            "types": ["Creature"],
+            "colors": ["G"],
+            "oracle_text": "Tap: Add G."
+          }
+        }
+      ],
+      "graveyard": []
+    },
+    {
+      "name": "Opponent A",
+      "life": 28,
+      "commander": {
+        "name": "Edgar Markov",
+        "mana_value": 6,
+        "types": ["Creature"],
+        "colors": ["W", "B", "R"],
+        "oracle_text": "Eminence. Whenever you cast another Vampire spell, create a 1/1 black Vampire creature token."
+      },
+      "battlefield": [
+        {
+          "controller": "Opponent A",
+          "tapped": false,
+          "power": 4,
+          "toughness": 4,
+          "card": {
+            "name": "Captivating Vampire",
+            "mana_value": 3,
+            "types": ["Creature"],
+            "colors": ["B"],
+            "oracle_text": "Other Vampire creatures you control get +1/+1."
+          }
+        }
+      ]
+    },
+    {
+      "name": "Opponent B",
+      "life": 40,
+      "commander": {
+        "name": "Muldrotha, the Gravetide",
+        "mana_value": 6,
+        "types": ["Creature"],
+        "colors": ["B", "G", "U"],
+        "oracle_text": "During each of your turns, you may play a permanent card of each permanent type from your graveyard."
+      },
+      "battlefield": []
+    },
+    {
+      "name": "Opponent C",
+      "life": 21,
+      "commander": {
+        "name": "Krenko, Mob Boss",
+        "mana_value": 4,
+        "types": ["Creature"],
+        "colors": ["R"],
+        "oracle_text": "Tap: Create X 1/1 red Goblin creature tokens, where X is the number of Goblins you control."
+      },
+      "battlefield": [
+        {
+          "controller": "Opponent C",
+          "tapped": true,
+          "power": 3,
+          "toughness": 3,
+          "card": {
+            "name": "Krenko, Mob Boss",
+            "mana_value": 4,
+            "types": ["Creature"],
+            "colors": ["R"],
+            "oracle_text": "Tap: Create X 1/1 red Goblin creature tokens, where X is the number of Goblins you control."
+          }
+        }
+      ]
+    }
+  ],
+  "legal_actions": [
+    {
+      "kind": "play_land",
+      "text": "Play Forest",
+      "card": {
+        "name": "Forest",
+        "mana_value": 0,
+        "types": ["Land"],
+        "colors": [],
+        "oracle_text": ""
+      },
+      "mana_cost": 0
+    },
+    {
+      "kind": "cast_spell",
+      "text": "Cast Cultivate",
+      "card": {
+        "name": "Cultivate",
+        "mana_value": 3,
+        "types": ["Sorcery"],
+        "colors": ["G"],
+        "oracle_text": "Search your library for up to two basic land cards, reveal those cards, put one onto the battlefield tapped and the other into your hand."
+      },
+      "mana_cost": 3
+    },
+    {
+      "kind": "cast_spell",
+      "text": "Cast Beast Within targeting Krenko, Mob Boss",
+      "card": {
+        "name": "Beast Within",
+        "mana_value": 3,
+        "types": ["Instant"],
+        "colors": ["G"],
+        "oracle_text": "Destroy target permanent. Its controller creates a 3/3 green Beast creature token."
+      },
+      "target_player": "Opponent C",
+      "target_card": "Krenko, Mob Boss",
+      "mana_cost": 3
+    },
+    {
+      "kind": "cast_spell",
+      "text": "Cast Rhystic Study",
+      "card": {
+        "name": "Rhystic Study",
+        "mana_value": 3,
+        "types": ["Enchantment"],
+        "colors": ["U"],
+        "oracle_text": "Whenever an opponent casts a spell, you may draw a card unless that player pays 1."
+      },
+      "mana_cost": 3
+    },
+    {
+      "kind": "pass",
+      "text": "Pass the turn"
+    }
+  ]
+}

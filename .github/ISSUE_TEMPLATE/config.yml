@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Private security report
+    url: https://github.com/stnmftnkgx-rgb/edh-rules-coach/security/advisories/new
+    about: Report command execution, path handling, download, or bridge vulnerabilities privately.

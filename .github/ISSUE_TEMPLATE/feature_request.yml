@@ -1,0 +1,23 @@
+name: Feature request
+description: Propose a focused capability or maintainability improvement.
+title: "feature: "
+labels: [enhancement, triage]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What user or maintainer problem would this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+    validations:
+      required: true
+  - type: textarea
+    id: boundaries
+    attributes:
+      label: Rules, data, licensing, or security boundaries
+      description: Note external engines, third-party data, or uncertain legality behavior.

@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "edh-rules-coach"
+version = "0.1.0"
+description = "A conservative, rules-aware coaching engine for Commander-style tabletop game states."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "GPL-3.0-or-later"
+authors = [{ name = "stnmftnkgx-rgb" }]
+keywords = ["edh", "commander", "rules-engine", "tabletop", "ai-safety"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Games/Entertainment :: Board Games",
+  "Topic :: Software Development :: Testing",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/stnmftnkgx-rgb/edh-rules-coach"
+Issues = "https://github.com/stnmftnkgx-rgb/edh-rules-coach/issues"
+Changelog = "https://github.com/stnmftnkgx-rgb/edh-rules-coach/blob/main/CHANGELOG.md"
+
+[project.scripts]
+edh-coach = "mtg_ai.__main__:main"
+mtg-ai = "mtg_ai.__main__:main"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+work/
+.venv/
+venv/
+
+# Editors and operating systems
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
+
+# Secrets and local settings
+.env
+.env.*
+!.env.example
+config/external_engine.json
+
+# User-owned game data
+data/decks/personal/
+data/screenshots/
+data/card_images/
+data/personal*.json
+
+# Downloaded or generated card data
+data/card_db/*
+!data/card_db/README.md
+
+# Generated models and run artifacts
+models/*
+!models/.gitkeep
+runs/*
+!runs/.gitkeep
+
+# External projects and binaries
+tools/forge-src/
+tools/forge-release/
+tools/forge-bridge/classes/
+tools/**/*.jar
+tools/**/*.exe
+tools/**/*.zip
+tools/**/*.7z
+
+# Nested repositories are never vendored
+**/.git/

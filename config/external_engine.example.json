@@ -1,0 +1,14 @@
+{
+  "description": "Example config for a future Forge/XMage wrapper.",
+  "command_contract": {
+    "input": "The wrapper receives one argument: path to state.json.",
+    "output": "The wrapper prints a JSON array of LegalAction objects to stdout.",
+    "failure": "Non-zero exit code means the coach falls back or reports an engine error."
+  },
+  "example_command": [
+    "java",
+    "-jar",
+    "tools\\forge-legal-actions-wrapper.jar"
+  ]
+}
+

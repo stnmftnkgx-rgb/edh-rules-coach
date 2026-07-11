@@ -1,0 +1,68 @@
+{
+  "turn": 3,
+  "active_player": "You",
+  "phase": "postcombat_main",
+  "source": "forge_probe_sample",
+  "confidence": 1.0,
+  "notes": [
+    "Minimal state for validating the headless Forge legal-action bridge."
+  ],
+  "players": [
+    {
+      "name": "Opponent",
+      "life": 20,
+      "hand": [],
+      "battlefield": [
+        {
+          "controller": "Opponent",
+          "tapped": false,
+          "power": 2,
+          "toughness": 2,
+          "card": {
+            "name": "Runeclaw Bear",
+            "mana_value": 2,
+            "types": ["Creature"],
+            "colors": ["G"],
+            "oracle_text": ""
+          }
+        }
+      ],
+      "graveyard": [],
+      "available_mana": 0,
+      "lands_played_this_turn": 0,
+      "known_deck": false
+    },
+    {
+      "name": "You",
+      "life": 20,
+      "hand": [
+        {
+          "name": "Shock",
+          "mana_value": 1,
+          "types": ["Instant"],
+          "colors": ["R"],
+          "oracle_text": "Shock deals 2 damage to any target."
+        }
+      ],
+      "battlefield": [
+        {
+          "controller": "You",
+          "tapped": false,
+          "card": {
+            "name": "Mountain",
+            "mana_value": 0,
+            "types": ["Land"],
+            "colors": [],
+            "oracle_text": "{T}: Add {R}."
+          }
+        }
+      ],
+      "graveyard": [],
+      "available_mana": 1,
+      "lands_played_this_turn": 1,
+      "known_deck": true
+    }
+  ],
+  "visible_stack": [],
+  "legal_actions": []
+}

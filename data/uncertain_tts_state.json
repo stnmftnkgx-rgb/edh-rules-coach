@@ -1,0 +1,42 @@
+{
+  "turn": 1,
+  "active_player": "You",
+  "phase": "unknown",
+  "source": "tts_screenshot",
+  "confidence": 0.18,
+  "notes": [
+    "Only rough card regions were detected. Card names, zones, life totals, and available mana are not confirmed."
+  ],
+  "players": [
+    {
+      "name": "You",
+      "life": 40,
+      "known_deck": true,
+      "available_mana": 0,
+      "lands_played_this_turn": 0,
+      "hand": [],
+      "battlefield": [],
+      "graveyard": []
+    },
+    {
+      "name": "Opponent A",
+      "life": 40,
+      "known_deck": false,
+      "battlefield": []
+    },
+    {
+      "name": "Opponent B",
+      "life": 40,
+      "known_deck": false,
+      "battlefield": []
+    },
+    {
+      "name": "Opponent C",
+      "life": 40,
+      "known_deck": false,
+      "battlefield": []
+    }
+  ],
+  "visible_stack": [],
+  "legal_actions": []
+}

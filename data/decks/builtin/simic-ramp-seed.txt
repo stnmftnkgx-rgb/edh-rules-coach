@@ -1,0 +1,24 @@
+# Training seed deck, not a full legal 100-card EDH list yet.
+Commander
+1 Aesi, Tyrant of Gyre Strait
+
+Deck
+1 Sol Ring
+1 Arcane Signet
+1 Cultivate
+1 Kodama's Reach
+1 Rampant Growth
+1 Growth Spiral
+1 Beast Within
+1 Counterspell
+1 Rhystic Study
+1 Llanowar Elves
+1 Coiling Oracle
+1 Mulldrifter
+1 Tatyova, Benthic Druid
+1 Avenger of Zendikar
+1 Forest
+1 Island
+1 Command Tower
+1 Simic Growth Chamber
+

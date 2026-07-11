@@ -1,0 +1,24 @@
+# Training seed deck, not a full legal 100-card EDH list yet.
+Commander
+1 Juri, Master of the Revue
+
+Deck
+1 Sol Ring
+1 Arcane Signet
+1 Village Rites
+1 Deadly Dispute
+1 Terminate
+1 Feed the Swarm
+1 Mayhem Devil
+1 Blood Artist
+1 Zulaport Cutthroat
+1 Goblin Bombardment
+1 Pitiless Plunderer
+1 Reassembling Skeleton
+1 Viscera Seer
+1 Dockside Chef
+1 Swamp
+1 Mountain
+1 Command Tower
+1 Rakdos Carnarium
+

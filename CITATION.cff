@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If this software supports your research or tooling, please cite the repository and release."
+title: "EDH Rules Coach"
+type: software
+authors:
+  - name: "stnmftnkgx-rgb"
+version: 0.1.0
+date-released: 2026-07-11
+license: GPL-3.0-or-later
+repository-code: "https://github.com/stnmftnkgx-rgb/edh-rules-coach"
+url: "https://github.com/stnmftnkgx-rgb/edh-rules-coach"

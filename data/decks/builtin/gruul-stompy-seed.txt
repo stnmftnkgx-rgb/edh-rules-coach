@@ -1,0 +1,24 @@
+# Training seed deck, not a full legal 100-card EDH list yet.
+Commander
+1 Xenagos, God of Revels
+
+Deck
+1 Sol Ring
+1 Arcane Signet
+1 Nature's Lore
+1 Farseek
+1 Beast Within
+1 Chaos Warp
+1 Llanowar Elves
+1 Elvish Mystic
+1 Sakura-Tribe Elder
+1 Questing Beast
+1 Inferno Titan
+1 Etali, Primal Storm
+1 Pathbreaker Ibex
+1 Rhythm of the Wild
+1 Forest
+1 Mountain
+1 Command Tower
+1 Gruul Turf
+

@@ -1,0 +1,53 @@
+name: Bug report
+description: Report a reproducible defect or incorrect rules result.
+title: "bug: "
+labels: [bug, triage]
+body:
+  - type: markdown
+    attributes:
+      value: "Remove private decklists, player identities, screenshots, API keys, and local paths before submitting."
+  - type: input
+    id: version
+    attributes:
+      label: Version or commit
+      placeholder: v0.1.0 or commit SHA
+    validations:
+      required: true
+  - type: dropdown
+    id: source
+    attributes:
+      label: Action source
+      options:
+        - Authoritative legal_actions input
+        - Forge bridge
+        - manual_fallback
+        - Screenshot/TTS pipeline
+        - Unknown
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Minimal reproduction
+      description: Include a small sanitized JSON state or exact command when possible.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior and rules evidence
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy check
+      options:
+        - label: I removed secrets, personal information, private decklists, and unrelated logs.
+          required: true
