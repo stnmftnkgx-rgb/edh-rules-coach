@@ -12,6 +12,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 - Add portable examples for personal-deck preparation and policy evaluation.
 - Expand authoritative legality fixtures and document unsupported comprehensive-rule interactions.
 
+## [0.1.2] - 2026-07-11
+
+### Fixed
+
+- Declared NumPy and headless OpenCV dependencies required by card-region detection so image tests behave consistently in clean environments.
+
 ## [0.1.1] - 2026-07-11
 
 ### Fixed
@@ -28,6 +34,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 - Portable PowerShell entry points for common workflows.
 - CI, contribution guidance, security policy, and repository hygiene checks.
 
-[Unreleased]: https://github.com/stnmftnkgx-rgb/edh-rules-coach/compare/v0.1.1...HEAD
+[Unreleased]: https://github.com/stnmftnkgx-rgb/edh-rules-coach/compare/v0.1.2...HEAD
+[0.1.2]: https://github.com/stnmftnkgx-rgb/edh-rules-coach/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/stnmftnkgx-rgb/edh-rules-coach/compare/v0.1.0...v0.1.1
 [0.1.0]: https://github.com/stnmftnkgx-rgb/edh-rules-coach/releases/tag/v0.1.0

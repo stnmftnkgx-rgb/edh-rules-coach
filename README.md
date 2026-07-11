@@ -32,7 +32,7 @@ This repository is an early public release. The fallback rules are deliberately 
 
 ## Quick start
 
-Requirements: Python 3.11 or newer. Pillow is installed for screenshot and card-image helpers; rules, deck, and text-state workflows otherwise use the Python standard library.
+Requirements: Python 3.11 or newer. Pillow, NumPy, and headless OpenCV are installed for screenshot and card-image helpers; rules, deck, and text-state workflows otherwise use the Python standard library.
 
 ```powershell
 git clone https://github.com/stnmftnkgx-rgb/edh-rules-coach.git

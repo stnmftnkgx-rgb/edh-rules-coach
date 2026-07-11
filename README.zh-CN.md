@@ -23,7 +23,7 @@ EDH Rules Coach 是一个本地优先、重视规则合法性的 Commander/EDH �
 
 ## 快速开始
 
-需要 Python 3.11 或更高版本。截图和卡图辅助功能需要 Pillow；规则、牌表和文本局面流程其余部分使用 Python 标准库。
+需要 Python 3.11 或更高版本。截图和卡图辅助功能需要 Pillow、NumPy 和无界面的 OpenCV；规则、牌表和文本局面流程其余部分使用 Python 标准库。
 
 ```powershell
 git clone https://github.com/stnmftnkgx-rgb/edh-rules-coach.git
