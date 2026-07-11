@@ -19,7 +19,7 @@ EDH Rules Coach 是一个本地优先、重视规则合法性的 Commander/EDH �
 - 可选连接 Forge；仓库不包含 Forge 源码和发行包。
 - 提供启发式、线性策略、Forge 动作先验和局面策略训练/评估工具。
 - 提供截图和 TTS 标注工具，并带低置信度安全闸门。
-- 当前有 123 个标准库单元测试。
+- 当前有 130 个单元测试。
 
 ## 快速开始
 
@@ -49,6 +49,15 @@ python -m unittest discover -s tests -v
 ## 项目边界
 
 当前的 fallback 规则不是完整的万智牌综合规则引擎。需要权威合法动作时，应连接 Forge 等外部引擎，或者在输入 JSON 中提供 `legal_actions`。示例输入见 [data/sample_state.json](data/sample_state.json)。
+
+在把局面发送给推荐器或外部规则引擎前，可以先验证 JSON：
+
+```powershell
+edh-coach validate-state --state data/sample_state.json
+edh-coach validate-state --state data/sample_state.json --json
+```
+
+项目随包分发 Draft 2020-12 Schema：[src/mtg_ai/schemas/game-state.schema.json](src/mtg_ai/schemas/game-state.schema.json)。它允许外部引擎增加扩展字段，同时检查核心结构和已知字段类型。
 
 ## 参与维护
 

@@ -12,6 +12,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 - Add portable examples for personal-deck preparation and policy evaluation.
 - Expand authoritative legality fixtures and document unsupported comprehensive-rule interactions.
 
+## [0.2.0] - 2026-07-11
+
+### Added
+
+- Added a packaged Draft 2020-12 game-state JSON Schema and `validate-state` CLI command with actionable JSON Pointer errors.
+
 ## [0.1.2] - 2026-07-11
 
 ### Fixed
@@ -34,7 +40,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 - Portable PowerShell entry points for common workflows.
 - CI, contribution guidance, security policy, and repository hygiene checks.
 
-[Unreleased]: https://github.com/stnmftnkgx-rgb/edh-rules-coach/compare/v0.1.2...HEAD
+[Unreleased]: https://github.com/stnmftnkgx-rgb/edh-rules-coach/compare/v0.2.0...HEAD
+[0.2.0]: https://github.com/stnmftnkgx-rgb/edh-rules-coach/compare/v0.1.2...v0.2.0
 [0.1.2]: https://github.com/stnmftnkgx-rgb/edh-rules-coach/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/stnmftnkgx-rgb/edh-rules-coach/compare/v0.1.0...v0.1.1
 [0.1.0]: https://github.com/stnmftnkgx-rgb/edh-rules-coach/releases/tag/v0.1.0

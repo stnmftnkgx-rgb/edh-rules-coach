@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "edh-rules-coach"
-version = "0.1.2"
+version = "0.2.0"
 description = "A conservative, rules-aware coaching engine for Commander-style tabletop game states."
 readme = "README.md"
 requires-python = ">=3.11"
@@ -26,6 +26,7 @@ dependencies = [
   "Pillow>=10.0",
   "numpy>=1.26",
   "opencv-python-headless>=4.10",
+  "jsonschema>=4.23",
 ]
 
 [project.urls]
@@ -42,3 +43,6 @@ package-dir = { "" = "src" }
 
 [tool.setuptools.packages.find]
 where = ["src"]
+
+[tool.setuptools.package-data]
+mtg_ai = ["schemas/*.json"]

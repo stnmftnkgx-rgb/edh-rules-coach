@@ -1,0 +1,118 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/stnmftnkgx-rgb/edh-rules-coach/main/src/mtg_ai/schemas/game-state.schema.json",
+  "title": "EDH Rules Coach game state",
+  "description": "Public JSON contract for rules-aware game-state inputs.",
+  "type": "object",
+  "required": ["turn", "active_player", "phase", "players"],
+  "properties": {
+    "turn": {"type": "integer", "minimum": 1},
+    "active_player": {"type": "string", "minLength": 1},
+    "phase": {"type": "string", "minLength": 1},
+    "source": {"type": "string"},
+    "confidence": {"type": "number", "minimum": 0, "maximum": 1},
+    "notes": {
+      "type": "array",
+      "items": {"type": "string"}
+    },
+    "players": {
+      "type": "array",
+      "minItems": 1,
+      "items": {"$ref": "#/$defs/player"}
+    },
+    "visible_stack": {
+      "type": "array",
+      "items": {"$ref": "#/$defs/card"}
+    },
+    "legal_actions": {
+      "type": "array",
+      "items": {"$ref": "#/$defs/legalAction"}
+    }
+  },
+  "additionalProperties": true,
+  "$defs": {
+    "card": {
+      "oneOf": [
+        {"type": "string", "minLength": 1},
+        {
+          "type": "object",
+          "required": ["name"],
+          "properties": {
+            "name": {"type": "string", "minLength": 1},
+            "mana_value": {"type": "number", "minimum": 0},
+            "cmc": {"type": "number", "minimum": 0},
+            "types": {
+              "type": "array",
+              "items": {"type": "string"}
+            },
+            "colors": {
+              "type": "array",
+              "items": {"type": "string"}
+            },
+            "oracle_text": {"type": "string"}
+          },
+          "additionalProperties": true
+        }
+      ]
+    },
+    "permanent": {
+      "type": "object",
+      "anyOf": [
+        {"required": ["card"]},
+        {"required": ["name"]}
+      ],
+      "properties": {
+        "card": {"$ref": "#/$defs/card"},
+        "name": {"type": "string", "minLength": 1},
+        "controller": {"type": "string"},
+        "tapped": {"type": "boolean"},
+        "summoning_sick": {"type": "boolean"},
+        "entered_this_turn": {"type": "boolean"},
+        "power": {"type": ["integer", "null"]},
+        "toughness": {"type": ["integer", "null"]}
+      },
+      "additionalProperties": true
+    },
+    "player": {
+      "type": "object",
+      "required": ["name"],
+      "properties": {
+        "name": {"type": "string", "minLength": 1},
+        "life": {"type": "integer"},
+        "commander": {"$ref": "#/$defs/card"},
+        "hand": {
+          "type": "array",
+          "items": {"$ref": "#/$defs/card"}
+        },
+        "battlefield": {
+          "type": "array",
+          "items": {"$ref": "#/$defs/permanent"}
+        },
+        "graveyard": {
+          "type": "array",
+          "items": {"$ref": "#/$defs/card"}
+        },
+        "available_mana": {"type": "integer", "minimum": 0},
+        "lands_played_this_turn": {"type": "integer", "minimum": 0},
+        "commander_casts": {"type": "integer", "minimum": 0},
+        "commander_cast_count": {"type": "integer", "minimum": 0},
+        "known_deck": {"type": "boolean"}
+      },
+      "additionalProperties": true
+    },
+    "legalAction": {
+      "type": "object",
+      "required": ["kind", "text"],
+      "properties": {
+        "kind": {"type": "string", "minLength": 1},
+        "text": {"type": "string", "minLength": 1},
+        "card": {"$ref": "#/$defs/card"},
+        "target_player": {"type": ["string", "null"]},
+        "target_card": {"type": ["string", "null"]},
+        "mana_cost": {"type": "number", "minimum": 0},
+        "metadata": {"type": "object"}
+      },
+      "additionalProperties": true
+    }
+  }
+}
