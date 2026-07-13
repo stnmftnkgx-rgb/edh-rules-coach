@@ -12,6 +12,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 - Add portable examples for personal-deck preparation and policy evaluation.
 - Expand authoritative legality fixtures and document unsupported comprehensive-rule interactions.
 
+## [0.2.2] - 2026-07-13
+
+### Added
+
+- Added release-triggered PyPI Trusted Publishing with isolated build, metadata validation, and OIDC authentication instead of a stored API token.
+
 ## [0.2.1] - 2026-07-13
 
 ### Added
@@ -46,7 +52,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 - Portable PowerShell entry points for common workflows.
 - CI, contribution guidance, security policy, and repository hygiene checks.
 
-[Unreleased]: https://github.com/stnmftnkgx-rgb/edh-rules-coach/compare/v0.2.1...HEAD
+[Unreleased]: https://github.com/stnmftnkgx-rgb/edh-rules-coach/compare/v0.2.2...HEAD
+[0.2.2]: https://github.com/stnmftnkgx-rgb/edh-rules-coach/compare/v0.2.1...v0.2.2
 [0.2.1]: https://github.com/stnmftnkgx-rgb/edh-rules-coach/compare/v0.2.0...v0.2.1
 [0.2.0]: https://github.com/stnmftnkgx-rgb/edh-rules-coach/compare/v0.1.2...v0.2.0
 [0.1.2]: https://github.com/stnmftnkgx-rgb/edh-rules-coach/compare/v0.1.1...v0.1.2
