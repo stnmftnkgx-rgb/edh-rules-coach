@@ -38,6 +38,13 @@ edh-coach recommend --state data/sample_state.json --generate-actions --top-k 5
 python -m unittest discover -s tests -v
 ```
 
+在隔离环境中构建并验证可安装的 wheel：
+
+```powershell
+python -m pip wheel . --no-deps --wheel-dir dist
+python scripts/smoke_test_wheel.py --wheel-dir dist --fixture data/sample_state.json
+```
+
 下载个人本地使用的卡牌数据：
 
 ```powershell
