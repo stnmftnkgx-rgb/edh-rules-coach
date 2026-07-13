@@ -60,6 +60,13 @@ Run the repository hygiene check:
 python scripts/check_repository.py
 ```
 
+Build and smoke-test the installable wheel in an isolated environment:
+
+```powershell
+python -m pip wheel . --no-deps --wheel-dir dist
+python scripts/smoke_test_wheel.py --wheel-dir dist --fixture data/sample_state.json
+```
+
 ## Optional card data
 
 Card data is downloaded by each user and remains outside version control:
