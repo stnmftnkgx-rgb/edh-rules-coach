@@ -17,6 +17,8 @@ def _run(command: list[str], *, cwd: Path, env: dict[str, str]) -> None:
         env=env,
         check=False,
         text=True,
+        encoding="utf-8",
+        errors="replace",
         stdout=subprocess.PIPE,
         stderr=subprocess.STDOUT,
     )
@@ -37,6 +39,10 @@ def _find_wheel(wheel_dir: Path) -> Path:
 
 
 def main(argv: list[str] | None = None) -> int:
+    for stream in (sys.stdout, sys.stderr):
+        if hasattr(stream, "reconfigure"):
+            stream.reconfigure(encoding="utf-8")
+
     parser = argparse.ArgumentParser(
         description="Install a built wheel in an isolated environment and smoke-test it."
     )
@@ -61,6 +67,8 @@ def main(argv: list[str] | None = None) -> int:
         entrypoint = scripts_dir / ("edh-coach.exe" if os.name == "nt" else "edh-coach")
         environment = os.environ.copy()
         environment.pop("PYTHONPATH", None)
+        environment["PYTHONUTF8"] = "1"
+        environment["PYTHONIOENCODING"] = "utf-8"
 
         _run(
             [
