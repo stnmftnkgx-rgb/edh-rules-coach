@@ -25,6 +25,15 @@ EDH Rules Coach 是一个本地优先、重视规则合法性的 Commander/EDH �
 
 需要 Python 3.11 或更高版本。截图和卡图辅助功能需要 Pillow、NumPy 和无界面的 OpenCV；规则、牌表和文本局面流程其余部分使用 Python 标准库。
 
+从 PyPI 安装正式版本：
+
+```powershell
+python -m pip install edh-rules-coach
+edh-coach --help
+```
+
+安装开发版本：
+
 ```powershell
 git clone https://github.com/stnmftnkgx-rgb/edh-rules-coach.git
 cd edh-rules-coach
@@ -69,6 +78,8 @@ edh-coach validate-state --state data/sample_state.json --json
 ## 参与维护
 
 欢迎提交真实 Bug、规则边界案例、文档改进和测试。修改同时影响 fallback 与 Forge 路径时，应在两个路径中保持逻辑一致，并补充小型回归测试。提交前请阅读 [CONTRIBUTING.md](CONTRIBUTING.md) 和 [SECURITY.md](SECURITY.md)。
+
+维护者发布流程见 [docs/publishing.md](docs/publishing.md)。
 
 ## 许可证
 

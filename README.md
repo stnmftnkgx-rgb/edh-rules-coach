@@ -34,6 +34,15 @@ This repository is an early public release. The fallback rules are deliberately 
 
 Requirements: Python 3.11 or newer. Pillow, NumPy, and headless OpenCV are installed for screenshot and card-image helpers; rules, deck, and text-state workflows otherwise use the Python standard library.
 
+Install a published release from PyPI:
+
+```powershell
+python -m pip install edh-rules-coach
+edh-coach --help
+```
+
+Install a development checkout:
+
 ```powershell
 git clone https://github.com/stnmftnkgx-rgb/edh-rules-coach.git
 cd edh-rules-coach
@@ -108,6 +117,8 @@ The versioned Draft 2020-12 contract is distributed with the package at [src/mtg
 ## Contributing
 
 Issues and pull requests are welcome. Small legality fixes should normally include focused tests for both the fallback rules path and the Forge bridge path when both are affected. Read [CONTRIBUTING.md](CONTRIBUTING.md) and [SECURITY.md](SECURITY.md) before submitting.
+
+Maintainer release instructions are documented in [docs/publishing.md](docs/publishing.md).
 
 ## License
 
